@@ -1,0 +1,21 @@
+# 聲音參考檔案（有聲音權／版權疑慮，切勿公開上傳）
+*.mp3
+*.wav
+ariana*.*
+
+# Python
+__pycache__/
+*.pyc
+glinda_env/
+venv/
+.venv/
+
+# 模型權重與快取
+*.safetensors
+*.bin
+*.pt
+.cache/
+
+# 系統檔
+.DS_Store
+Thumbs.db
